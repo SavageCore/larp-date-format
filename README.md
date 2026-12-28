@@ -6,9 +6,9 @@ order, and the year is shown in full by default: `12/27/2026 23:45` in
 month/day/year order, `27/12/2026 23:45` in day/month/year order.
 
 It is a DLL that works on the title's own code in memory, so it does not
-care which runner launched the game. VODKA, LarpCity,
-[Kelvaroq](https://github.com/fablinoo/kelvaroq) and other runners work,
-as does any loader that puts the DLL in the game process.
+care which runner launched the game. Larp More Better, qfv, Tequila,
+VODKA and other runners work, as does any loader that puts the DLL in the
+game process.
 
 The game has no Date Format setting. The order comes from the locale in
 its datetime formatter, and **Clock Format** (under Settings → UI →
