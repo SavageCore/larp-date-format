@@ -1,6 +1,6 @@
 [package]
 name = "larp-date-format"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2024"
 description = "Standalone native mod that gives the numeric save date a selectable field order"
 license = "MIT"
