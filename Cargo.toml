@@ -1,0 +1,17 @@
+[package]
+name = "larp-date-format"
+version = "0.0.0"
+edition = "2024"
+description = "Standalone native mod that gives the numeric save date a selectable field order"
+license = "MIT"
+publish = false
+
+[lib]
+name = "larp_date_format"
+crate-type = ["cdylib"]
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1
+strip = "debuginfo"
