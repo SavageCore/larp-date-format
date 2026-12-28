@@ -1,0 +1,19 @@
+<!-- Merge this section into the <tab type="ui"> of your NativeSettings.xml
+     (the file beside NativeSettings.asi / in the VISE plugins folder).
+     Native Settings adds sections of a built-in tab after the title's own
+     sections, so the rows land at the end of the UI tab, directly below
+     Clock Format, under their own Date and Time header.
+     Requires this mod (larp_date_format.dll) for the rows to take effect:
+     the rows only write date_format / date_year to the title's settings.ini.
+     https://git.gtahub.st/rdtg/native-settings -->
+<section label="Date and Time">
+  <row label="Date Format" help="Order of the numeric date the title shows, for example on save slots. The locale's separator (such as /) is kept. See Year Format for the year itself." mode="restart" file="settings" key="date_format" env="LARP_DATE_FORMAT" default="mdy">
+    <choice value="mdy" label="Month/Day/Year" />
+    <choice value="dmy" label="Day/Month/Year" />
+    <choice value="ymd" label="Year/Month/Day" />
+  </row>
+  <row label="Year Format" help="How the year is shown in dates, for example on save slots. Full year shows all four digits (2026); Two-digit year shows the last two (26)." mode="restart" file="settings" key="date_year" env="LARP_DATE_YEAR" default="yyyy">
+    <choice value="yy" label="Two-digit year" />
+    <choice value="yyyy" label="Full year" />
+  </row>
+</section>
